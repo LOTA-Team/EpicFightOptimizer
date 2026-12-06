@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.lota.epicfightoptimizer.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.epicfightoptimizer.refmap.json",
+  "mixins": [
+    "PlayerPatchMixin"
+  ],
+  "client": [
+    "client.WearableItemLayerMixin",
+    "client.SkinnedMeshMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
